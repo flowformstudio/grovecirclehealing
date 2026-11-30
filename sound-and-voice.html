@@ -55,6 +55,26 @@
           { "@type": "City", "name": "San Francisco, California" },
           { "@type": "AdministrativeArea", "name": "East Bay, California" }
         ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Sound & Voice Activation with Chris Young-Ginzburg",
+        "description": "Moments from an in-person Sound & Voice Activation class with Chris Young-Ginzburg of Grove Circle Healing.",
+        "thumbnailUrl": "https://img.youtube.com/vi/F92kioPQgQ4/maxresdefault.jpg",
+        "uploadDate": "2024-03-26T10:02:05-07:00",
+        "duration": "PT2M18S",
+        "contentUrl": "https://www.youtube.com/watch?v=F92kioPQgQ4",
+        "embedUrl": "https://www.youtube.com/embed/F92kioPQgQ4"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Sound Healing & Voice Activation | A Talk with Chris Young-Ginzburg",
+        "description": "Chris Young-Ginzburg shares how she began using her voice for healing, and simple practices like sighing and humming to move energy, settle the nervous system and reconnect with yourself. Recorded April 2026.",
+        "thumbnailUrl": "https://img.youtube.com/vi/t0paOqWnobo/maxresdefault.jpg",
+        "uploadDate": "2026-11-29T21:30:00-08:00",
+        "duration": "PT26M41S",
+        "contentUrl": "https://www.youtube.com/watch?v=t0paOqWnobo",
+        "embedUrl": "https://www.youtube.com/embed/t0paOqWnobo"
       }
     ]
   }
@@ -308,6 +328,35 @@
       height: 28px;
       fill: var(--teal);
       margin-left: 4px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem;
+      max-width: 1120px;
+      margin: 0 auto;
+      align-items: start;
+    }
+    .video-grid .video-embed {
+      max-width: none;
+    }
+    .video-card__title {
+      color: #fff;
+      font-size: 1.25rem;
+      margin: 1.4rem 0 0.35rem;
+    }
+    .video-section .video-card__meta {
+      font-size: 0.95rem;
+      margin: 0 auto;
+      color: rgba(255,255,255,0.6);
+    }
+    .video-grid .video-embed__play-btn {
+      width: 68px;
+      height: 68px;
+    }
+    @media (max-width: 900px) {
+      .video-grid { grid-template-columns: 1fr; gap: 3rem; max-width: 640px; }
     }
 
     /* ── VIDEO TESTIMONIALS ──────────────────────────────────── */
@@ -651,25 +700,53 @@
     <div class="container">
       <p class="eyebrow animate">See It In Action</p>
       <h2 class="animate animate-delay-1">Experience the Practice</h2>
-      <p class="animate animate-delay-2">Watch a Sound & Voice Activation session and feel what becomes possible when sound moves without fear.</p>
-      <a
-        href="https://www.youtube.com/watch?v=F92kioPQgQ4"
-        class="video-embed animate animate-delay-3"
-        target="_blank"
-        rel="noopener"
-        aria-label="Watch Sound & Voice Activation with Chris Young-Ginzburg on YouTube"
-      >
-        <img
-          src="https://img.youtube.com/vi/F92kioPQgQ4/hqdefault.jpg"
-          alt="Preview of Sound & Voice Activation with Chris Young-Ginzburg" loading="lazy" decoding="async">
-        <span class="video-embed__play" aria-hidden="true">
-          <span class="video-embed__play-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M8 5v14l11-7z"></path>
-            </svg>
+      <p class="animate animate-delay-2">Watch a Sound & Voice Activation class and a full talk with Chris, and feel what becomes possible when sound moves without fear.</p>
+      <div class="video-grid">
+        <div class="video-card animate animate-delay-3">
+          <a
+            href="https://www.youtube.com/watch?v=F92kioPQgQ4"
+            class="video-embed"
+            target="_blank"
+            rel="noopener"
+            aria-label="Watch Sound &amp; Voice Activation with Chris Young-Ginzburg on YouTube"
+          >
+            <img
+              src="https://img.youtube.com/vi/F92kioPQgQ4/maxresdefault.jpg"
+              alt="Preview of Sound &amp; Voice Activation with Chris Young-Ginzburg" loading="lazy" decoding="async">
+          <span class="video-embed__play" aria-hidden="true">
+            <span class="video-embed__play-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z"></path>
+              </svg>
+            </span>
           </span>
-        </span>
-      </a>
+          </a>
+          <h3 class="video-card__title">Sound &amp; Voice Activation</h3>
+          <p class="video-card__meta">Moments from an in-person class &middot; 2 min</p>
+        </div>
+        <div class="video-card animate animate-delay-3">
+          <a
+            href="https://www.youtube.com/watch?v=t0paOqWnobo"
+            class="video-embed"
+            target="_blank"
+            rel="noopener"
+            aria-label="Watch Sound Healing &amp; Voice Activation, a talk with Chris Young-Ginzburg, on YouTube"
+          >
+            <img
+              src="https://img.youtube.com/vi/t0paOqWnobo/maxresdefault.jpg"
+              alt="Preview of Sound Healing &amp; Voice Activation, a talk with Chris Young-Ginzburg" loading="lazy" decoding="async">
+          <span class="video-embed__play" aria-hidden="true">
+            <span class="video-embed__play-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z"></path>
+              </svg>
+            </span>
+          </span>
+          </a>
+          <h3 class="video-card__title">Sound Healing &amp; Voice Activation</h3>
+          <p class="video-card__meta">A talk with Chris &middot; 27 min</p>
+        </div>
+      </div>
     </div>
   </section>
 
