@@ -94,6 +94,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261121u">
   <style>
+    /* Long testimonial quotes: smaller, easy-to-read size */
+    .quote-section blockquote.quote--long {
+      font-size: clamp(1.2rem, 2vw, 1.6rem);
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto 1.75rem;
+      letter-spacing: 0;
+    }
     /* ── TWO-COLUMN INTRO ─────────────────────────────────────── */
     .two-col {
       padding: 7rem 0;
@@ -1083,7 +1091,7 @@
   <!-- ═══ TESTIMONIAL ════════════════════════════════════════════ -->
   <section class="quote-section">
     <div class="container--narrow">
-      <blockquote class="animate">
+      <blockquote class="animate quote--long">
         "Chris, thank you again for facilitating such a magical and healing experience. It really was one of the most sacred and special blessings I have received. Thank you for doing what you do. It's a gift to our planet, to be sure."
       </blockquote>
       <cite class="animate animate-delay-1">T. Seman, 2026</cite>
