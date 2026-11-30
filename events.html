@@ -159,6 +159,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261121u">
   <style>
+    /* Short featured quote: a bit smaller than the site default */
+    .quote-section blockquote.quote--medium {
+      font-size: clamp(1.7rem, 3.2vw, 2.9rem);
+      line-height: 1.35;
+      margin-bottom: 2rem;
+    }
     /* Long testimonial quotes: smaller, easy-to-read size */
     .quote-section blockquote.quote--long {
       font-size: clamp(1.2rem, 2vw, 1.6rem);
@@ -685,7 +691,7 @@
       <span></span><span></span><span></span>
     </div>
     <div class="container--narrow">
-      <blockquote class="animate">
+      <blockquote class="animate quote--medium">
         "Sound is simply the doorway.<br>Your body is the healer."
       </blockquote>
       <cite class="animate animate-delay-1">— Chris Young-Ginzburg</cite>
