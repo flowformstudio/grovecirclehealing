@@ -94,6 +94,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261121u">
   <style>
+    /* Hero: keyword heading styled as the small eyebrow; tagline keeps the big look */
+    .page-hero h1.eyebrow {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.68rem;
+      font-weight: 500;
+      line-height: 1.6;
+      letter-spacing: 0.2em;
+      color: rgba(255,255,255,0.5);
+      margin: 0 0 1.5rem;
+    }
+    .page-hero p.page-hero__title {
+      font-family: var(--font-display); font-size-adjust: var(--font-display-adjust);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: #fff;
+      font-size: clamp(2.5rem, 6vw, 6rem);
+      margin: 0 auto;
+      max-width: none;
+    }
     /* Long testimonial quotes: smaller, easy-to-read size */
     .quote-section blockquote.quote--long {
       font-size: clamp(1.2rem, 2vw, 1.6rem);
@@ -733,6 +754,16 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Do you offer group sound baths in Sonoma County and the Bay Area?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. I lead group sound baths for private gatherings, retreats, wellness days and corporate teams throughout Sonoma County, including Santa Rosa, Sebastopol and Petaluma, as well as Napa Valley, Marin, San Francisco and the East Bay. I bring the instruments to you." }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between a sound bath and a private sound healing session?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A sound bath is a shared group experience: everyone lies back and is bathed in the sound of crystal bowls, gongs, drums and voice. A private sound healing session is one-on-one in your home, with the instruments, voice and guidance tailored to what your body and energy need that day." }
+    },
+    {
+      "@type": "Question",
       "name": "Where can I book a sound healing session in Sonoma County or the Bay Area?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -827,8 +858,8 @@
     <span class="page-hero__ring"></span>
     <div class="page-hero__stars" aria-hidden="true"></div>
     <div class="container--narrow">
-      <p class="eyebrow eyebrow--light animate">Sound Healing</p>
-      <h1 class="animate animate-delay-1">Where Sound<br><em style="font-style:italic; color:var(--gold-light);">Meets the Body's Wisdom</em></h1>
+      <h1 class="eyebrow eyebrow--light animate">Sound Healing in Sonoma County &amp; the Bay Area</h1>
+      <p class="page-hero__title animate animate-delay-1">Where Sound<br><em style="font-style:italic; color:var(--gold-light);">Meets the Body's Wisdom</em></p>
       <p class="animate animate-delay-2">Private sound healing in Sonoma County to guide the nervous system into deep rest, emotional release, and lasting restoration.</p>
     </div>
   </div>
@@ -1158,6 +1189,14 @@
           <p>You lie back and listen. I play crystal singing bowls, gongs and chimes, a medicine drum, rain drum and maracas, and use my voice, along with guided visualization and breath. There's nothing you need to do or figure out.</p>
         </div>
         <div class="faq-item animate">
+          <h3>Do you offer group sound baths in Sonoma County and the Bay Area?</h3>
+          <p>Yes. I lead group sound baths for private gatherings, retreats, wellness days and corporate teams throughout Sonoma County, including Santa Rosa, Sebastopol and Petaluma, as well as Napa Valley, Marin, San Francisco and the East Bay. I bring the instruments to you. <a href="events-retreats-and-corporate.html" style="color:var(--teal-dark);text-decoration:underline;">Plan a group sound bath</a>.</p>
+        </div>
+        <div class="faq-item animate">
+          <h3>What&rsquo;s the difference between a sound bath and a private sound healing session?</h3>
+          <p>A sound bath is a shared group experience: everyone lies back and is bathed in the sound of crystal bowls, gongs, drums and voice. A private sound healing session is one-on-one in your home, with the instruments, voice and guidance tailored to what your body and energy need that day.</p>
+        </div>
+        <div class="faq-item animate">
           <h3>Do I need any experience?</h3>
           <p>No. Sessions are for anyone, whether it's your first time or you've been practicing for years.</p>
         </div>
@@ -1195,7 +1234,7 @@
             <a href="https://www.instagram.com/grovecirclehealing/" class="footer__social" aria-label="Instagram">
               <img src="img/webflow/instagram.svg" alt="" loading="lazy" decoding="async">
             </a>
-            <a href="https://www.youtube.com/channel/UCwaJB66tytgtwmN_7BAYu6g" class="footer__social" aria-label="YouTube">
+            <a href="https://www.youtube.com/@grovecirclehealing" class="footer__social" aria-label="YouTube">
               <img src="img/webflow/youtube.svg" alt="" loading="lazy" decoding="async">
             </a>
           </div>
@@ -1229,7 +1268,7 @@
           <p class="footer__col-heading">Connect</p>
           <ul class="footer__links">
             <li><a href="https://www.instagram.com/grovecirclehealing/"             class="footer__link">Instagram</a></li>
-            <li><a href="https://www.youtube.com/channel/UCwaJB66tytgtwmN_7BAYu6g" class="footer__link">YouTube</a></li>
+            <li><a href="https://www.youtube.com/@grovecirclehealing" class="footer__link">YouTube</a></li>
             <li><a href="mailto:fluidgirlproductions@gmail.com"                       class="footer__link">Email Us</a></li>
           </ul>
         </div>
