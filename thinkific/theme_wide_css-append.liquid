@@ -656,7 +656,8 @@ body .footer .section__divide { border-color: rgba(255, 255, 255, 0.1) !importan
 
 /* ---------- Next class artwork (membership page countdown, section yIm1NhOMN) ----------
    The Thinkific countdown section has no image field, so the class artwork is set here.
-   Change the URL when the next class changes. */
+   Change the URL when the next class changes. Artwork is landscape 3:2 with text in it:
+   phone = full width at 3:2, desktop = whole picture (contain) beside the text. Never crop it. */
 body .countdown[data-section-uid="yIm1NhOMN"] .countdown__wrapper {
   display: grid !important;
   grid-template-columns: minmax(0, 1fr) !important;
@@ -667,10 +668,10 @@ body .countdown[data-section-uid="yIm1NhOMN"] .countdown__wrapper {
 body .countdown[data-section-uid="yIm1NhOMN"] .countdown__wrapper::before {
   content: "";
   display: block;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 3 / 2;
   order: -1;
   grid-row: 1;
-  background: #E8E6EF url("https://www.grovecirclehealing.com/img/from-ashes-to-wings-2026.jpg") center / cover no-repeat;
+  background: url("https://www.grovecirclehealing.com/img/year-of-the-fire-goat-2027.jpg") center / cover no-repeat;
 }
 body .countdown[data-section-uid="yIm1NhOMN"] .section__headings,
 body .countdown[data-section-uid="yIm1NhOMN"] .section__content {
@@ -690,6 +691,7 @@ body .countdown[data-section-uid="yIm1NhOMN"] .section__content { padding: 0 1.6
     grid-row: 1 / span 2;
     aspect-ratio: auto;
     min-height: 100%;
+    background-size: contain;
   }
   body .countdown[data-section-uid="yIm1NhOMN"] .section__headings { grid-column: 2; align-self: end; padding: 3.4rem 3.4rem 1.8rem 3.2rem !important; }
   body .countdown[data-section-uid="yIm1NhOMN"] .section__content { grid-column: 2; align-self: start; padding: 0 3.4rem 3.4rem 3.2rem !important; }
