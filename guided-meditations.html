@@ -42,13 +42,28 @@
         "name": "Healing the 7 Energy Centers (guided meditation)",
         "description": "A 38-minute guided meditation read by Chris Young-Ginzburg in her own voice, with music in the background: a sequence she created from the psychic meditation tools she has learned over many years, to bring awareness and healing to the seven energy centers of the body. Instant download right after checkout.",
         "image": "https://www.grovecirclehealing.com/img/meditation-7-energy-centers-stones.jpg",
-        "brand": { "@type": "Organization", "name": "Grove Circle Healing", "url": "https://www.grovecirclehealing.com/" },
+        "brand": { "@type": "Brand", "name": "Grove Circle Healing" },
         "offers": {
           "@type": "Offer",
           "price": "10.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
-          "url": "https://grovecirclehealing.thinkific.com/enroll/3957429"
+          "url": "https://grovecirclehealing.thinkific.com/enroll/3957429",
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "US",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          },
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US" },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+              "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
+            }
+          }
         }
       }
     ]
