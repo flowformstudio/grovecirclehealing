@@ -284,7 +284,8 @@
 
     .event-item__image {
       width: 100%;
-      aspect-ratio: 2 / 1;
+      aspect-ratio: 3 / 2; /* same shape for every event picture */
+      height: auto;
       object-fit: cover;
       border-radius: var(--radius-md);
       box-shadow: 0 10px 24px rgba(26, 25, 22, 0.1);
@@ -324,7 +325,6 @@
     .event-item__action { grid-column: 3; }
     .event-item > div { min-width: 0; }
     .event-item__description { color: var(--muted); font-size: 0.9rem; line-height: 1.7; margin-top: 0.8rem; }
-    .event-item__image--square { aspect-ratio: 1; height: auto; object-fit: contain; }
     .event-item__image--logo { object-fit: contain; background: #fff8f1; padding: 0.75rem; }
     .event-item:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
 
@@ -617,7 +617,7 @@
 
         <a href="https://www.facebook.com/groups/femfrequency/" class="event-item animate" target="_blank" rel="noopener">
           <div class="event-item__date"><div class="event-item__day">30</div><div class="event-item__month">Dec</div></div>
-          <img src="img/sound-of-freedom-2026.jpg" alt="Chris in a gold crown and pink robe holding a golden wing at sunset. Let your body speak. Let your voice move. Let your spirit be free." class="event-item__image" style="aspect-ratio:3 / 2;" loading="lazy" decoding="async">
+          <img src="img/sound-of-freedom-2026.jpg" alt="Chris in a gold crown and pink robe holding a golden wing at sunset. Let your body speak. Let your voice move. Let your spirit be free." class="event-item__image" loading="lazy" decoding="async">
           <div>
             <span class="event-item__tag">Online Talk · Feminine Frequency Festival</span>
             <h3 class="event-item__title">The Sound of Freedom</h3>
@@ -628,7 +628,7 @@
         </a>
         <a href="membership.html#next-class" class="event-item animate">
           <div class="event-item__date"><div class="event-item__day">8</div><div class="event-item__month">Jan</div></div>
-          <img src="img/year-of-the-fire-goat-2027-square.jpg" alt="The Year of the Fire Goat: Embracing Creativity, Compassion and Inner Transformation class artwork" class="event-item__image" style="object-fit:contain;" loading="lazy" decoding="async">
+          <img src="img/year-of-the-fire-goat-card.jpg" alt="The Year of the Fire Goat: Embracing Creativity, Compassion and Inner Transformation class artwork" class="event-item__image" loading="lazy" decoding="async">
           <div>
             <span class="event-item__tag">Online Membership Class</span>
             <h3 class="event-item__title">The Year of the Fire Goat: Embracing Creativity, Compassion &amp; Inner Transformation</h3>
@@ -639,7 +639,7 @@
         </a>
         <a href="https://www.eventbrite.com/e/2002765153487?aff=oddtdtcreator" class="event-item animate" target="_blank" rel="noopener">
           <div class="event-item__date"><div class="event-item__day">23</div><div class="event-item__month">Jan</div></div>
-          <img src="img/medicine-of-the-horse-2027.jpg" alt="The Medicine of the Horse day-long retreat event artwork" class="event-item__image" style="object-fit:contain;" loading="lazy" decoding="async">
+          <img src="img/medicine-of-the-horse-card.jpg" alt="The Medicine of the Horse: A Day of Healing with Horses. A woman resting her forehead against a horse" class="event-item__image" loading="lazy" decoding="async">
           <div>
             <span class="event-item__tag">Day Retreat · Horses · Sound Healing</span>
             <h3 class="event-item__title">The Medicine of the Horse, Day-Long Retreat</h3>
@@ -650,7 +650,7 @@
         </a>
         <div class="event-item animate">
           <div class="event-item__date"><div class="event-item__day">13</div><div class="event-item__month">Feb</div></div>
-          <img src="img/valentines-stables-2027.jpg" alt="Three women smiling together in the stables at Belos Cavalos, two of them holding white flowers" class="event-item__image" style="aspect-ratio:4 / 3;" loading="lazy" decoding="async">
+          <img src="img/valentines-stables-2027.jpg" alt="Three women smiling together in the stables at Belos Cavalos, two of them holding white flowers" class="event-item__image" style="object-position:center 35%;" loading="lazy" decoding="async">
           <div>
             <span class="event-item__tag">Sound Healing · Horses</span>
             <h3 class="event-item__title">Valentine’s Sound Healing in the Stables</h3>
@@ -659,8 +659,8 @@
           </div>
         </div>
         <div class="event-item animate">
-          <div class="event-item__date"><div class="event-item__day">2027</div><div class="event-item__month">Coming Soon</div></div>
-          <img src="img/temple-coming-soon.jpg" alt="Coming Soon — Temple of Expression" class="event-item__image event-item__image--square" loading="lazy">
+          <div class="event-item__date"><div class="event-item__day" style="font-size:1.75rem;">2027</div><div class="event-item__month">Coming Soon</div></div>
+          <img src="img/temple-coming-soon.jpg" alt="Coming Soon — Temple of Expression" class="event-item__image" style="object-position:center 35%;" loading="lazy">
           <div><span class="event-item__tag">Coming in 2027</span><h3 class="event-item__title">Temple of Expression</h3><p class="event-item__description">A new Temple of Expression event is coming in 2027. Stay tuned for the date and details!</p></div>
         </div>
       </div>
