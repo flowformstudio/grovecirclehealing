@@ -26,7 +26,8 @@ These files are invisible to visitors but are what Google and AI assistants (Cha
 - `membership.html` is the on-site Grove Circle Membership page (sign-up, free preview and sign-in buttons go to Thinkific). Its "Next Class" card (title, description, date line, the countdown's `data-deadline`, artwork), the curriculum list, the "When is the next class?" FAQ answer and the matching `FAQPage` JSON-LD all go out of date after each monthly class. **Whenever the next membership class changes on `events.html`, update all of those on `membership.html` in the same commit.**
 - `empowering-the-artist.html` and `the-bodys-wisdom.html` are the on-site course pages; enrollment buttons go to Thinkific. Keep their prices and lesson counts matching Thinkific.
 - Every "Membership" link on the site points to `membership.html`, not to Thinkific. Keep it that way.
-- FAQ sections on `soundhealing.html` and `events-retreats-and-corporate.html` each have a matching `FAQPage` JSON-LD block. If a visible question or answer changes, change it there too.
+- The FAQ section on `soundhealing.html` has a matching `FAQPage` JSON-LD block. If a visible question or answer changes, change it there too.
+- `events-retreats-and-corporate.html` is for companies only. Its package prices (Team Reset, Wellness Day, Signature Offsite) also appear in its `Service` JSON-LD `offers` and in `llms.txt`; keep all three matching. Weddings, birthdays and other private events live on `soundhealing.html#group-events`.
 - Prices, services, service area (Sonoma County + SF Bay Area), credentials: keep the JSON-LD (`Service`, `areaServed`, `Person`) and `llms.txt` matching the visible pages.
 - `llms.txt` has an "Upcoming events" list (with an "as of" date) plus facts, prices, background and Q&A; update it whenever any of those change.
 - New page: copy the `<head>` pattern from an existing page (title, description, canonical, `og:`/`twitter:` tags, JSON-LD) and link it from `llms.txt`.

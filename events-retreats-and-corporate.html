@@ -40,7 +40,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Events, Retreats & Corporate",
+          "name": "Corporate Sound Healing",
           "item": "https://www.grovecirclehealing.com/events-retreats-and-corporate"
         }
       ]
@@ -48,15 +48,15 @@
     {
       "@type": "Service",
       "@id": "https://www.grovecirclehealing.com/events-retreats-and-corporate#service",
-      "name": "Corporate Wellness & Event Sound Healing",
+      "name": "Corporate Sound Healing & Team Wellness",
       "serviceType": [
         "Corporate Wellness",
-        "Sound Healing for Events",
+        "Corporate Sound Healing",
         "Retreat Sound Healing"
       ],
       "image": "https://www.grovecirclehealing.com/img/corporate-coyote-retreat-2026.jpg",
       "url": "https://www.grovecirclehealing.com/events-retreats-and-corporate",
-      "description": "Corporate sound healing and wellness experiences in Sonoma County and the SF Bay Area for corporate gatherings, leadership retreats, conferences, and special events. Sound healer for hire for corporate wellness sessions, retreats, weddings, birthday parties, music festivals, ceremonies, baby and mother blessings, spiritual talks, and yoga events. Sessions include guided meditation, live crystal-bowl sound healing, and optional group voice activation. Trauma-aware and neuroscience-informed, from 45-minute lunchtime sound baths to full-day immersive retreats. Custom pricing based on group size, travel, location, and duration. Past clients include Sephora and All Day I Dream.",
+      "description": "Live sound healing for company teams in Sonoma County, Napa Valley and the San Francisco Bay Area: offsites, wellness days, leadership retreats and conferences. Chris Young-Ginzburg brings the instruments, the setup and the guidance. In most cases the client provides the space, mats, blankets and chairs. No experience required. Works with groups of many sizes, usually with an hour to set up and an hour to pack up. Liability insurance carried. Visits can be one time, or once or twice a month. Prices are starting prices; the final price depends on group size, location and length. For a mental health awareness week at Sephora, Chris led about five sound healings of 30 to 45 minutes through the day, with a different group in each.",
       "provider": {
         "@type": "HealthAndBeautyBusiness",
         "@id": "https://www.grovecirclehealing.com/#business",
@@ -67,16 +67,16 @@
         {
           "@type": "BusinessAudience",
           "name": "Companies and workplace teams"
-        },
-        {
-          "@type": "Audience",
-          "name": "Retreat leaders, event organizers, and private hosts"
         }
       ],
       "areaServed": [
         {
           "@type": "AdministrativeArea",
           "name": "Sonoma County, California"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Napa County, California"
         },
         {
           "@type": "AdministrativeArea",
@@ -101,9 +101,44 @@
       ],
       "availableChannel": {
         "@type": "ServiceChannel",
-        "name": "Event & Corporate Inquiry Form",
+        "name": "Corporate Inquiry Form",
         "serviceUrl": "https://www.grovecirclehealing.com/events-retreats-and-corporate#inquiry"
-      }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Team Reset",
+          "description": "60 minutes. Guided meditation and a live sound bath with crystal bowls and other instruments.",
+          "url": "https://www.grovecirclehealing.com/events-retreats-and-corporate#packages",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "1500",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Wellness Day",
+          "description": "About 9 am to 3 or 4 pm. Around five sound healings of 30 to 45 minutes each, with a different group each time.",
+          "url": "https://www.grovecirclehealing.com/events-retreats-and-corporate#packages",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "3000",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Signature Offsite",
+          "description": "2 to 4 hours, designed for the team. Choose from sound healing, guided meditation, voice activation and movement.",
+          "url": "https://www.grovecirclehealing.com/events-retreats-and-corporate#packages",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "3500",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
     },
     {
       "@type": "Service",
@@ -296,186 +331,10 @@
       margin-top: 0.5rem;
     }
 
-    /* ── VERSATILE SETTINGS ───────────────────────────────────── */
-    .settings-section {
-      padding: 7rem 0;
-      background: var(--cream-dark);
-    }
-    .settings-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(380px, 0.95fr);
-      gap: 4rem;
-      align-items: start;
-    }
-    .settings-copy .eyebrow {
-      font-size: 1.05rem;
-      margin-bottom: 1rem;
-    }
-    .settings-copy h2 {
-      margin-bottom: 1.5rem;
-      max-width: 16ch;
-      line-height: 1.02;
-    }
-    .settings-intro,
-    .settings-outro {
-      color: var(--muted);
-      font-size: 1.05rem;
-      line-height: 1.85;
-    }
-    .settings-intro {
-      margin-bottom: 2.5rem;
-      max-width: 650px;
-    }
-    .settings-panel {
-      margin-bottom: 2rem;
-    }
-    .settings-panel h4 {
-      font-size: 1.35rem;
-      margin-bottom: 1rem;
-      color: var(--charcoal);
-    }
-    .settings-list {
-      list-style: none;
-      display: grid;
-      gap: 0.85rem;
-      margin: 0;
-      padding: 0;
-    }
-    .settings-list li {
-      position: relative;
-      padding-left: 1.5rem;
-      color: var(--muted);
-      font-size: 1rem;
-      line-height: 1.6;
-    }
-    .settings-list li::before {
-      content: '•';
-      position: absolute;
-      left: 0;
-      top: 0;
-      color: var(--teal-dark);
-      font-size: 1.2rem;
-      line-height: 1.2;
-    }
-    .inquiry-form-card {
-      background: linear-gradient(180deg, rgba(255,255,255,0.99) 0%, rgba(252,245,231,0.99) 100%);
-      border-radius: var(--radius-md);
-      padding: 2.2rem 2.3rem;
-      border: 1px solid rgba(201, 153, 74, 0.3);
-      border-left: 5px solid var(--gold-light);
-      margin-bottom: 2rem;
-      box-shadow: 0 22px 48px rgba(26, 25, 22, 0.1);
-    }
-    .inquiry-form-card__title {
-      font-family: var(--font-display); font-size-adjust: var(--font-display-adjust);
-      font-size: clamp(1.77rem, 2.99vw, 2.72rem);
-      font-weight: 500;
-      line-height: 0.98;
-      margin-bottom: 1.15rem;
-      color: var(--charcoal);
-    }
-    .inquiry-form-card p {
-      color: var(--charcoal-soft);
-      font-size: 1.08rem;
-      line-height: 1.72;
-      margin-bottom: 1.25rem;
-    }
-    .inquiry-form-card__button {
-  font-family: var(--font-body);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 3.1rem;
-      padding: 0.95rem 2rem;
-      border-radius: var(--radius-pill);
-      background: var(--teal);
-      color: #fff;
-      font-size: 1rem;
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      text-transform: none;
-      box-shadow: 0 12px 28px rgba(42, 157, 143, 0.22);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-  line-height: 1.2;
-      border: 1px solid transparent;
-    }
-    .inquiry-form-card__button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 36px rgba(42, 157, 143, 0.28);
-    }
-    .settings-outro {
-      max-width: 640px;
-      margin-bottom: 2rem;
-    }
-    .settings-gallery {
-      display: grid;
-      gap: 1.5rem;
-    }
-    .settings-photo {
-      width: 100%;
-      border-radius: var(--radius-lg);
-      object-fit: cover;
-      box-shadow: 0 18px 42px rgba(26, 25, 22, 0.12);
-      background: #ddd;
-    }
-    .settings-photo--tall {
-      aspect-ratio: 4 / 3;
-    }
-    .settings-photo--wide {
-      aspect-ratio: 4 / 3;
-    }
-
     /* ── RESPONSIVE ───────────────────────────────────────────── */
     @media (max-width: 900px) {
       .two-col__inner { grid-template-columns: 1fr; }
       .cards-grid { grid-template-columns: 1fr; }
-      .settings-layout { grid-template-columns: 1fr; }
-    }
-    /* ─── FAQ ─────────────────────────────────────────────────── */
-    .faq-section {
-      padding: 7rem 0;
-      background: var(--cream);
-    }
-    .faq-section .section-header {
-      text-align: center;
-      margin-bottom: 3.5rem;
-    }
-    .faq-section .section-header .eyebrow { margin-bottom: 1rem; }
-    .faq-list {
-      max-width: 1040px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
-    .faq-item {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--teal);
-      border-radius: var(--radius-md);
-      padding: 2.25rem 2.25rem 2rem;
-      box-shadow: var(--shadow-soft);
-    }
-    .faq-item h3 {
-      font-family: var(--font-display); font-size-adjust: var(--font-display-adjust);
-      font-size: 1.55rem;
-      font-weight: 600;
-      line-height: 1.25;
-      color: var(--charcoal);
-      margin: 0 0 0.9rem;
-    }
-    .faq-item p {
-      margin: 0;
-      font-size: 1rem;
-      line-height: 1.75;
-      color: var(--body-text);
-    }
-    @media (max-width: 768px) {
-      .faq-section { padding: 4.5rem 0; }
-      .faq-section .section-header { margin-bottom: 2.5rem; }
-      .faq-list { grid-template-columns: 1fr; gap: 1rem; }
-      .faq-item { padding: 1.75rem 1.5rem 1.5rem; }
-      .faq-item h3 { font-size: 1.35rem; }
     }
     /* ─── Research sources ───────────────────────────────────── */
     sup.cite { font-size: 0.7em; line-height: 0; margin-left: 0.1em; }
@@ -600,51 +459,43 @@
       .inquiry-form, .inquiry-form__success { padding: 2rem 1.35rem 1.75rem; }
       .inquiry-form .form-row { grid-template-columns: 1fr; gap: 0; }
     }
+    /* ── CORPORATE PAGE ── */
+    .page-hero .btn{margin-top:2rem;}
+    .proof{background:#fff;border-bottom:1px solid var(--border);padding:2rem 0;}
+    .proof__row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.25rem 3rem;color:var(--charcoal);font-variant-numeric:lining-nums;}
+    .proof__row img{width:auto;object-fit:contain;}
+    .proof__row a{color:inherit;text-decoration:none;}
+    .proof__row a:hover{text-decoration:underline;}
+    .proof__stars{color:var(--gold,#c4994a);letter-spacing:.08em;margin-right:.4rem;}
+    .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4rem;margin:0;}
+    .facts div{padding:1.5rem 0;border-top:1px solid var(--border);}
+    .facts dt{font-weight:600;color:var(--charcoal);margin-bottom:.4rem;}
+    .facts dd{margin:0;color:var(--muted);line-height:1.75;}
+    .packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;align-items:stretch;}
+    .pack{background:var(--cream);border-radius:var(--radius-md);padding:2.25rem;display:flex;flex-direction:column;}
+    .pack h3{font-size:1.6rem;margin-bottom:.35rem;}
+    .pack__len{color:var(--teal-dark);font-weight:600;margin-bottom:1.25rem;}
+    .pack ul{padding-left:1.2rem;margin:0 0 1.75rem;line-height:1.7;color:var(--muted);}
+    .pack li{margin-bottom:.5rem;}
+    .pack__price{margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--border);font-variant-numeric:lining-nums;}
+    .two-col--story{padding-top:0;}
+    .places{padding:7rem 0;background:#fff;}
+    .places__intro{max-width:38rem;margin:1.25rem auto 0;color:var(--muted);line-height:1.75;}
+    .places__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:1rem;}
+    .places figure{margin:0;}
+    .places img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius-lg);}
+    @media (max-width:700px){.places{padding:4.5rem 0;}.places__grid{grid-template-columns:1fr;}}
+    .ongoing{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem 4rem;align-items:center;margin-top:2rem;padding:2.5rem 2.25rem;border-radius:var(--radius-md);background:#fff;}
+    .ongoing h3{font-size:1.9rem;margin-bottom:1rem;}
+    .ongoing p{color:var(--muted);line-height:1.75;margin-bottom:.75rem;}
+    .ongoing .pack__len{color:var(--teal-dark);}
+    .packs-cta{text-align:center;margin-top:3rem;}
+    .packs-cta p{max-width:40rem;margin-inline:auto;line-height:1.75;color:var(--muted);margin-bottom:1.5rem;}
+    @media (max-width:900px){.packs,.facts,.ongoing{grid-template-columns:1fr;}}
   </style>
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.grovecirclehealing.com/events-retreats-and-corporate#faq",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can I hire a sound healer for my team or event?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, anywhere in Sonoma County and the San Francisco Bay Area. Experiences range from a 45-minute lunchtime sound bath to a full-day immersive retreat, combining guided meditation, live crystal bowls, and optional voice activation."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is pricing set?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pricing is custom, based on group size, travel, location, and duration."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What kinds of events do you work with?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Retreats, corporate events, weddings and birthday parties, music festivals, ceremonies, baby and mother blessings, spiritual events, and yoga events."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who have you worked with?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sephora, Deep House Yoga, and Waking Hour, among others."
-      }
-    }
-  ]
-}
-  </script>
 </head>
 <body>
 
@@ -674,7 +525,7 @@
           <li><a href="media.html"     class="nav__link">Media</a></li>
           <li><a href="resources.html" class="nav__link">Resources</a></li>
         </ul>
-        <a href="index.html#contact" class="nav__cta">Book a Session</a>
+        <a href="#inquiry" class="nav__cta">Check a Date</a>
         <button class="nav__toggle" id="navToggle" aria-label="Open menu">
           <span></span><span></span><span></span>
         </button>
@@ -696,25 +547,31 @@
     <a href="about.html"       class="nav__mobile-link">About</a>
     <a href="media.html"       class="nav__mobile-link">Media</a>
     <a href="resources.html" class="nav__mobile-link">Resources</a>
-    <a href="index.html#contact" class="btn btn-primary" style="margin-top:1rem;">Book a Session</a>
+    <a href="#inquiry" class="btn btn-primary" style="margin-top:1rem;">Check a Date</a>
   </div>
 
 
-  <!-- ═══ PAGE HERO ═════════════════════════════════════════════ -->
+  <!-- ═══ PAGE HERO ═══ -->
   <div class="page-hero" style="background-image: url('img/corporate-sound-healing-heart.jpeg');">
-    <div class="page-hero__tile-bg"></div>
-    <span class="page-hero__ring"></span>
-    <div class="page-hero__stars" aria-hidden="true"></div>
     <div class="container--narrow">
-      <p class="eyebrow eyebrow--light animate">Events, Retreats & Corporate</p>
-      <h1 class="animate animate-delay-1">Corporate Sound Healing &amp; Wellness Experiences</h1>
-      <p class="animate animate-delay-2">Bring a restorative and memorable wellness experience to your next corporate gathering, leadership retreat, conference, or special event.</p>
+      <p class="eyebrow eyebrow--light animate">Corporate Sound Healing</p>
+      <h1 class="animate animate-delay-1">Help Your Team Reset</h1>
+      <p class="animate animate-delay-2">Live sound experiences for Bay Area and Sonoma County offsites, wellness days and leadership retreats. I bring the instruments and guide the session. Your team simply sits back and listens.</p>
+      <a href="#inquiry" class="btn btn-primary animate animate-delay-3">Check a date for your team</a>
     </div>
   </div>
 
-
-  <!-- ═══ INTRO ═════════════════════════════════════════════════ -->
   <main id="main">
+  <div class="proof">
+    <div class="container proof__row">
+      <img src="img/webflow/sephora-logo-1.png" alt="Sephora" style="height:18px;">
+      <img src="img/webflow/waking-hr-logo-1.png" alt="Waking Hour" style="height:48px;">
+      <a href="index.html#reviews"><span class="proof__stars" aria-hidden="true">★★★★★</span>5.0 from 9 Google reviews</a>
+      <a href="https://www.yelp.com/biz/grove-circle-healing-santa-rosa-3" target="_blank" rel="noopener"><span class="proof__stars" aria-hidden="true">★★★★★</span>5.0 from 34 Yelp reviews</a>
+    </div>
+  </div>
+
+  <!-- ═══ INTRO ═══ -->
   <section class="two-col">
     <div class="container">
       <div class="two-col__inner">
@@ -723,7 +580,7 @@
           <h2 class="animate animate-delay-1">Bring Sound to Your Group</h2>
           <p class="animate animate-delay-2">Wellbeing isn't a luxury, it's a long-term investment in performance, culture, and retention. These trauma-aware, neuroscience-informed sessions help shift teams out of survival mode and into sustainable vitality.</p>
           <p class="animate animate-delay-2">Whether you're planning a team offsite, a wellness day, or a leadership retreat, I'll bring the instruments, the setup, and the guidance, and shape each session around your group and what your people need most right now.</p>
-          <a href="index.html#contact" class="btn btn-primary animate animate-delay-3">Plan Your Reset</a>
+          <a href="#inquiry" class="btn btn-primary animate animate-delay-3">Plan Your Reset</a>
         </div>
         <img
           src="img/corporate-sephora-sound-healing-setup-optimized.jpg"
@@ -735,137 +592,122 @@
     </div>
   </section>
 
-
-  <!-- ═══ THE EXPERIENCE ════════════════════════════════════════ -->
-  <section class="feature-cards">
+  <!-- ═══ SEPHORA ═══ -->
+  <section class="two-col two-col--story">
     <div class="container">
-      <div class="section-header">
-        <p class="eyebrow animate">What's Included</p>
-        <h2 class="animate animate-delay-1">What a Group Sound Healing Session Includes</h2>
-      </div>
-      <div class="cards-grid">
-
-        <div class="feature-card animate animate-delay-1">
-          <img
-            src="img/webflow/chris-s-v-drum-june-2024.jpg"
-            alt="Chris holding a frame drum while guiding a group sound and voice session"
-            class="feature-card__img" loading="lazy" decoding="async">
-          <div>
-            <h3>Guided Meditation</h3>
-            <p>A grounding, intentional opening that settles the nervous system and brings the group into presence</p>
-          </div>
+      <div class="two-col__inner">
+        <img src="img/sephora-2026-corporate-session.jpeg" alt="Office meeting room set with rows of mats, a gong and crystal bowls for a Sephora team sound healing session" class="two-col__img animate" loading="lazy" decoding="async">
+        <div class="two-col__text">
+          <p class="eyebrow animate">Client Story</p>
+          <h2 class="animate animate-delay-1">A Day of Rest at Sephora</h2>
+          <p class="animate animate-delay-2">For a mental health awareness week, I turned a meeting room at Sephora into a quiet space with soft light, a gong and crystal singing bowls.</p>
+          <p class="animate animate-delay-2">I led about five sound healings through the day, each 30 to 45 minutes. A different group came to each one, so people could choose the time that worked for them.</p>
+          <em class="note animate animate-delay-3">One Sephora participant said it was such a nice reset to their day, and that they enjoyed having a little break in the momentum of their work.</em>
         </div>
-
-        <div class="feature-card animate animate-delay-2">
-          <img
-            src="img/webflow/img-9031-large.jpg"
-            alt="Chris playing crystal singing bowls outdoors among the trees"
-            class="feature-card__img" loading="lazy" decoding="async">
-          <div>
-            <h3>Sound Healing</h3>
-            <p>Live crystal bowls, as well as other sound healing instruments, woven into an immersive sound journey tailored to your group</p>
-          </div>
-        </div>
-
-        <div class="feature-card animate animate-delay-3">
-          <img
-            src="img/corporate-heather-jinn-liz-celebrate-optimized.jpg"
-            alt="Participants exploring movement and vocal expression with a frame drum"
-            class="feature-card__img" loading="lazy" decoding="async">
-          <div>
-            <h3>Sound &amp; Voice Activation</h3>
-            <p>Optional vocal play and group sound expression, a surprisingly joyful way to build connection and trust</p>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
+  <!-- ═══ PACKAGES ═══ -->
+  <section class="feature-cards" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="animate">Three Ways to Bring Sound to Your Team</h2>
+      </div>
+      <div class="packs">
+        <article class="pack animate">
+          <h3>Team Reset</h3>
+          <p class="pack__len">60 minutes</p>
+          <ul><li>Guided meditation to settle in</li><li>Live sound bath with crystal bowls and other instruments</li><li>Fits a lunch hour or a break in the agenda</li></ul>
+          <p class="pack__price"><strong>$1,500+</strong></p>
+        </article>
+        <article class="pack animate animate-delay-1">
+          <h3>Wellness Day</h3>
+          <p class="pack__len">About 9 am to 3 or 4 pm</p>
+          <ul><li>Around five sound healings, 30 to 45 minutes each</li><li>A different group each time, so people join when their schedule allows</li><li>Suits large workplaces and mental health awareness events</li></ul>
+          <p class="pack__price"><strong>$3,000+</strong></p>
+        </article>
+        <article class="pack animate animate-delay-2">
+          <h3>Signature Offsite</h3>
+          <p class="pack__len">2 to 4 hours, designed for your team</p>
+          <ul><li>We talk first about what your team needs, then I create the experience around it</li><li>Choose from sound healing, guided meditation, voice activation and movement</li><li>Movement is led from my dance background, and no experience is needed</li></ul>
+          <p class="pack__price"><strong>$3,500+</strong></p>
+        </article>
+      </div>
+      <div class="ongoing animate">
+        <div>
+          <h3>Make It a Regular Part of Work</h3>
+          <p>I can come once or twice a month, so taking care of mental health becomes a routine and not a one-time event. Choose a single session or a full Wellness Day for each visit.</p>
+          <p>The Art of Renewal series below can also be part of your program.</p>
+        </div>
+        <div class="ongoing__side">
+          <p class="pack__len">Once or twice a month</p>
+          <p>The price depends on your group size and the kind of visit. We can work it out together by phone.</p>
+        </div>
+      </div>
+      <div class="packs-cta">
+        <p>These are starting prices. The final price depends on how many people are coming, the location and the length. We&rsquo;ll go over the details together on a phone call.</p>
+        <a href="#inquiry" class="btn btn-primary">Check a date for your team</a>
+      </div>
+    </div>
+  </section>
 
-  <!-- ═══ WHY IT WORKS ══════════════════════════════════════════ -->
+  <!-- ═══ SETTINGS ═══ -->
+  <section class="places">
+    <div class="container">
+      <div class="section-header"><h2 class="animate">From Meeting Rooms to Horse Arenas</h2>
+        <p class="places__intro animate animate-delay-1">Every space is different, and I shape the setup to fit it. Here are a few places I&rsquo;ve brought sound healing.</p></div>
+      <div class="places__grid">
+        <figure class="animate"><img src="img/corporate-coyote-retreat-2026.jpg" alt="Chris Young-Ginzburg playing a steel tongue drum beside crystal singing bowls, with horses and guests nearby in a horse arena" loading="lazy" decoding="async"></figure>
+        <figure class="animate"><img src="img/corporate-EnWv2026-optimized.jpg" alt="Large gong, crystal singing bowls and candles set up in a small indoor room" loading="lazy" decoding="async"></figure>
+        <figure class="animate"><img src="s heal dark view.jpeg" alt="Crystal bowls, a gong, candles and mats under purple light in a meeting room" loading="lazy" decoding="async"></figure>
+        <figure class="animate"><img src="img/horse-arena-sound-healing-setup.jpg" alt="Crystal singing bowls on a white table with flowers, facing a circle of chairs in a horse arena" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRACTICAL ═══ -->
+  <section class="two-col">
+    <div class="container">
+      <div class="section-header"><h2 class="animate">What You Need to Know Before You Book</h2></div>
+      <dl class="facts animate">
+        <div><dt>Experience</dt><dd>None required.</dd></div>
+        <div><dt>What I bring</dt><dd>The instruments, the setup and the guidance. In most cases, the client provides the space, mats, blankets and chairs. I do have a few things on hand that I can provide.</dd></div>
+        <div><dt>Made for your group</dt><dd>I&rsquo;m happy to curate something special around what your group needs.</dd></div>
+        <div><dt>Space</dt><dd>A conference room or open area that can be kept quiet. Plan for one yoga mat per person, with a little room around it.</dd></div>
+        <div><dt>Group size</dt><dd>I work with groups of many sizes. Tell me about how many people you expect, and we can plan the session around that.</dd></div>
+        <div><dt>Setup time</dt><dd>I usually need the room for an hour before to set up and an hour after to pack up.</dd></div>
+        <div><dt>Insurance</dt><dd>Yes, I carry liability insurance.</dd></div>
+        <div><dt>Where</dt><dd>Sonoma County, Napa Valley and the San Francisco Bay Area.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="container">
+      <blockquote class="animate">"Chris, the sound bath was transformative. Your talent created such a peaceful, healing atmosphere that resonated with everyone."</blockquote>
+      <cite class="animate animate-delay-1">H. Wood, 2026</cite>
+    </div>
+  </section>
+
+  <!-- ═══ RESEARCH ═══ -->
   <section class="two-col">
     <div class="container">
       <div class="two-col__inner">
-        <div class="two-col__photos">
-          <img
-            src="img/corporate-img-8390-optimized.jpg"
-            alt="Participants resting under blankets during a candlelit group sound bath"
-            class="two-col__img animate" loading="lazy" decoding="async">
-          <img
-            src="img/corporate-coyote-retreat-2026.jpg"
-            alt="Chris Young-Ginzburg playing a steel tongue drum beside crystal singing bowls during a retreat sound healing session in a horse arena"
-            class="two-col__img two-col__img--retreat animate" width="1600" height="1067" loading="lazy" decoding="async">
-        </div>
         <div class="two-col__text">
-          <p class="eyebrow animate">The Science</p>
-          <h2 class="animate animate-delay-1">Why It Works</h2>
-          <p class="animate animate-delay-2"><strong>Grounded in research. Felt by your people.</strong></p>
-          <p class="animate animate-delay-2">Sound meditation helps the body shift out of fight-or-flight and into rest. In a study of 62 adults, a single one-hour singing bowl session was followed by significantly less tension, anger, fatigue, and low mood.<sup class="cite"><a href="#source-1">1</a></sup> A 2025 review of 19 clinical studies found that singing bowls may help ease anxiety and improve sleep.<sup class="cite"><a href="#source-2">2</a></sup></p>
-          <ul class="why-list animate animate-delay-3">
-            <li>Greater capacity to manage stress without overwhelm</li>
-            <li>Tools to prevent burnout before it begins</li>
-            <li>A calmer, clearer mind in high-pressure environments</li>
-            <li>Stronger team connection and psychological safety</li>
-            <li>Renewed creativity and fresh thinking</li>
-          </ul>
-          <em class="note animate animate-delay-4">Support your team's wellbeing from the inside out.</em>
+          <h2 class="animate">What the Research Says</h2>
+          <p class="animate animate-delay-1">In a study of 62 adults, a single one-hour singing bowl session was followed by significantly less tension, anger, fatigue, and low mood.<sup class="cite"><a href="#source-1">1</a></sup></p>
+          <p class="animate animate-delay-1">A 2025 review of 19 clinical studies found that singing bowls may help ease anxiety and improve sleep.<sup class="cite"><a href="#source-2">2</a></sup></p>
           <ol class="sources animate animate-delay-4">
             <li id="source-1">Goldsby et al., &ldquo;<a href="https://doi.org/10.1177/2156587216668109" target="_blank" rel="noopener">Effects of Singing Bowl Sound Meditation on Mood, Tension, and Well-being</a>,&rdquo; <i>Journal of Evidence-Based Complementary &amp; Alternative Medicine</i>, 2017.</li>
             <li id="source-2">Cai et al., &ldquo;<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12063014/" target="_blank" rel="noopener">Therapeutic effects of singing bowls: a systematic review of clinical studies</a>,&rdquo; <i>Integrative Medicine Research</i>, 2025.</li>
           </ol>
         </div>
+        <img src="img/corporate-img-8390-optimized.jpg" alt="Participants resting in recliners under blankets while Chris plays a frame drum" class="two-col__img animate" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
 
-
-  <!-- ═══ RETREATS & EVENTS ═════════════════════════════════════ -->
-  <section class="settings-section">
-    <div class="container">
-      <div class="settings-layout">
-        <div class="settings-copy">
-          <p class="eyebrow animate">Booking</p>
-          <h2 class="animate animate-delay-1">Versatile Sound Healing Services for Any Setting</h2>
-          <p class="settings-intro animate animate-delay-2">Whether you're a corporation aiming to boost employee morale or a private event organizer seeking to craft a one-of-a-kind experience, my tailored services cater to diverse needs. From intimate ceremonies to grand festivals, my modalities promote relaxation, connection, growth and more.</p>
-
-          <div class="settings-panel animate animate-delay-3">
-            <h4>I serve in the following environments and settings:</h4>
-            <ul class="settings-list">
-              <li>Retreats</li>
-              <li>Corporate Events</li>
-              <li>Birthday Parties &amp; Weddings</li>
-              <li>Music Festivals</li>
-              <li>Ceremonies of all kinds</li>
-              <li>Baby &amp; Mother Blessings</li>
-              <li>Spiritual Talks &amp; Events</li>
-              <li>Yoga Events</li>
-            </ul>
-          </div>
-
-          <div class="inquiry-form-card animate animate-delay-4">
-            <h4 class="inquiry-form-card__title">Submit Your Inquiry</h4>
-            <p>If you're interested in hiring me for a retreat, event, ceremony, or corporate experience, use this form to share your details. This is the best place to submit your inquiry and begin the conversation.</p>
-            <a href="#inquiry" class="inquiry-form-card__button">Submit Inquiry</a>
-            <!-- REVERT OPTION (Oct 2026): the inquiry used to open Chris's JotForm in a new tab.
-                 To go back, replace the line above with:
-                 <a href="https://form.jotform.com/260485852564163" class="inquiry-form-card__button" target="_blank" rel="noopener">Submit Inquiry</a>
-                 and remove (or hide) the <section id="inquiry"> below. -->
-          </div>
-
-        </div>
-
-        <div class="settings-gallery">
-          <img src="img/corporate-EnWv2026-optimized.jpg" alt="Sound healing circle prepared for an event" class="settings-photo settings-photo--tall animate animate-delay-1" loading="lazy" decoding="async">
-          <img src="s heal dark view.jpeg" alt="Group sound healing session in a large indoor venue" class="settings-photo settings-photo--wide animate animate-delay-2" loading="lazy" decoding="async">
-          <img src="img/horse-arena-sound-healing-setup.jpg" alt="Crystal singing bowls and sound healing instruments arranged on a white-covered table in a horse arena" class="settings-photo settings-photo--wide animate animate-delay-3" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ═══ EXAMPLE CORPORATE SERIES ═══════════════════════════ -->
   <section class="renewal-section" id="art-of-renewal" aria-labelledby="renewal-heading">
     <div class="container">
       <h2 id="renewal-heading">An Example of What We Could Create Together</h2>
@@ -941,7 +783,6 @@
         <p>Each experience is approximately 60–75 minutes and can be scheduled weekly, biweekly, or monthly.</p>
         <p>Organizations may book the complete three-part series or explore an ongoing wellness partnership with monthly or twice-monthly experiences.</p>
         <p>Available throughout Sonoma County, Napa Valley, and the San Francisco Bay Area.</p>
-        <a href="#inquiry" class="btn btn--primary">Inquire About Corporate Experiences</a>
         </div>
       </div>
     </div>
@@ -952,14 +793,14 @@
   <section class="inquiry-section" id="inquiry">
     <div class="container">
       <div class="section-header">
-        <p class="eyebrow animate">Event &amp; Corporate Inquiry</p>
-        <h2 class="animate animate-delay-1">Tell Me About Your Event</h2>
-        <p class="inquiry-section__intro animate animate-delay-2">I&rsquo;d love to know more about your vision and how I can help. Share what you can; every field except name, email, and event type is optional.</p>
+        <p class="eyebrow animate">Corporate Inquiry</p>
+        <h2 class="animate animate-delay-1">Check a Date for Your Team</h2>
+        <p class="inquiry-section__intro animate animate-delay-2">Share what you know so far. Only your first name, email and type of event are required. Then we&rsquo;ll set up a phone call to talk through the details.</p>
       </div>
 
       <form class="inquiry-form animate animate-delay-2" id="inquiryForm" action="https://formspree.io/f/meerdjgb" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="New event inquiry from Grove Circle Healing website">
-        <input type="hidden" name="form" value="Event &amp; Corporate Inquiry">
+        <input type="hidden" name="_subject" value="New corporate inquiry from Grove Circle Healing website">
+        <input type="hidden" name="form" value="Corporate Inquiry">
 
         <div class="inquiry-form__group">
           <p class="inquiry-form__group-title">About you</p>
@@ -994,11 +835,11 @@
           <fieldset class="form-field">
             <legend>Type of Event <span class="req" aria-hidden="true">*</span></legend>
             <div class="chips">
-              <label class="chip"><input type="checkbox" name="event_type[]" value="Corporate Event" id="event_type-0"><span>Corporate Event</span></label>
-              <label class="chip"><input type="checkbox" name="event_type[]" value="Retreat" id="event_type-1"><span>Retreat</span></label>
-              <label class="chip"><input type="checkbox" name="event_type[]" value="Private Celebration" id="event_type-2"><span>Private Celebration</span></label>
-              <label class="chip"><input type="checkbox" name="event_type[]" value="Festival" id="event_type-3"><span>Festival</span></label>
-              <label class="chip"><input type="checkbox" name="event_type[]" value="School/Youth Event" id="event_type-4"><span>School/Youth Event</span></label>
+              <label class="chip"><input type="checkbox" name="event_type[]" value="Team Offsite" id="event_type-0"><span>Team Offsite</span></label>
+              <label class="chip"><input type="checkbox" name="event_type[]" value="Leadership Retreat" id="event_type-1"><span>Leadership Retreat</span></label>
+              <label class="chip"><input type="checkbox" name="event_type[]" value="Wellness Day" id="event_type-2"><span>Wellness Day</span></label>
+              <label class="chip"><input type="checkbox" name="event_type[]" value="Monthly Program" id="event_type-6"><span>Monthly Program</span></label>
+              <label class="chip"><input type="checkbox" name="event_type[]" value="Conference" id="event_type-3"><span>Conference</span></label>
               <label class="chip"><input type="checkbox" name="event_type[]" value="Other" id="event_type-5"><span>Other</span></label>
             </div>
           </fieldset>
@@ -1034,6 +875,7 @@
             <div class="chips">
               <label class="chip"><input type="checkbox" name="experience[]" value="Sound Healing & Guided Meditation" id="experience-0"><span>Sound Healing & Guided Meditation</span></label>
               <label class="chip"><input type="checkbox" name="experience[]" value="Sound & Voice Activation Workshop" id="experience-1"><span>Sound & Voice Activation Workshop</span></label>
+              <label class="chip"><input type="checkbox" name="experience[]" value="Movement" id="experience-4"><span>Movement</span></label>
               <label class="chip"><input type="checkbox" name="experience[]" value="Speaking Engagement / Talk" id="experience-2"><span>Speaking Engagement / Talk</span></label>
               <label class="chip"><input type="checkbox" name="experience[]" value="Other" id="experience-3"><span>Other</span></label>
             </div>
@@ -1044,6 +886,8 @@
               <label class="chip"><input type="radio" name="session_length" value="30 mins" id="session_length-0"><span>30 mins</span></label>
               <label class="chip"><input type="radio" name="session_length" value="60 mins" id="session_length-1"><span>60 mins</span></label>
               <label class="chip"><input type="radio" name="session_length" value="90 mins" id="session_length-2"><span>90 mins</span></label>
+              <label class="chip"><input type="radio" name="session_length" value="2 to 4 hours" id="session_length-5"><span>2 to 4 hours</span></label>
+              <label class="chip"><input type="radio" name="session_length" value="Full day, several sessions" id="session_length-4"><span>Full day, several sessions</span></label>
               <label class="chip"><input type="radio" name="session_length" value="Other / not sure" id="session_length-3"><span>Other / not sure</span></label>
             </div>
           </fieldset>
@@ -1060,7 +904,7 @@
         <div class="inquiry-form__footer">
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAEJa7Xln5csPlaYc"></div>
           <button type="submit" class="btn btn-primary">Send Inquiry</button>
-          <p class="inquiry-form__note">You&rsquo;ll hear back from Chris directly by email.</p>
+          <p class="inquiry-form__note">Chris will email you to set up a phone call.</p>
         </div>
         <div class="inquiry-form__msg inquiry-form__msg--error" id="inquiryError" hidden></div>
       </form>
@@ -1109,44 +953,11 @@
   </script>
 
 
-  <!-- ═══ FAQ ═══════════════════════════════════════════════════ -->
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header">
-        <p class="eyebrow animate">Questions</p>
-        <h2 class="animate animate-delay-1">Frequently Asked Questions</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item animate">
-          <h3>Can I hire a sound healer for my team or event?</h3>
-          <p>Yes, anywhere in Sonoma County and the San Francisco Bay Area. Experiences range from a 45-minute lunchtime sound bath to a full-day immersive retreat, combining guided meditation, live crystal bowls, and optional voice activation.</p>
-        </div>
-        <div class="faq-item animate">
-          <h3>How is pricing set?</h3>
-          <p>Pricing is custom, based on group size, travel, location, and duration.</p>
-        </div>
-        <div class="faq-item animate">
-          <h3>What kinds of events do you work with?</h3>
-          <p>Retreats, corporate events, weddings and birthday parties, music festivals, ceremonies, baby and mother blessings, spiritual events, and yoga events.</p>
-        </div>
-        <div class="faq-item animate">
-          <h3>Who have you worked with?</h3>
-          <p>Sephora, Deep House Yoga, and Waking Hour, among others.</p>
-        </div>
-      </div>
+  <section class="two-col" style="padding:3.5rem 0;">
+    <div class="container--narrow" style="text-align:center;">
+      <p>Planning a wedding, birthday, blessing or festival? <a href="soundhealing.html#group-events" style="color:var(--teal-dark);">See sound healing for private events</a>.</p>
     </div>
   </section>
-
-
-  <!-- ═══ CTA BANNER ═════════════════════════════════════════════ -->
-  <section class="cta-banner">
-    <div class="container--narrow">
-      <h2 class="animate">Bring Healing to Your Team</h2>
-      <p class="animate animate-delay-1">Reach out today to explore how we can elevate your event with the power of sound, voice and meditation.</p>
-      <a href="index.html#contact" class="btn btn-white animate animate-delay-2">Get in Touch</a>
-    </div>
-  </section>
-
 
   <!-- ═══ FOOTER ════════════════════════════════════════════════ -->
   </main>
