@@ -396,13 +396,16 @@
     }
     .mb-price__per { color: rgba(255,255,255,0.72); font-size: 0.95rem; }
     .mb-price__trial {
-      padding: 0.35rem 0.95rem;
-      border: 1px solid rgba(223, 185, 106, 0.5);
+      align-self: center;
+      padding: 0.6rem 1.3rem;
       border-radius: var(--radius-pill);
-      color: var(--gold-light);
-      font-size: 0.68rem;
-      font-weight: 500;
-      letter-spacing: 0.14em;
+      background: linear-gradient(135deg, #FFE29A 0%, #F2BE4E 55%, #E5A52F 100%);
+      box-shadow: 0 0 0 4px rgba(242, 190, 78, 0.18), 0 6px 26px rgba(242, 190, 78, 0.42);
+      color: #1C1504;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.2;
       text-transform: uppercase;
     }
     .mb-hero__tagline { font-family: var(--font-display); font-size-adjust: var(--font-display-adjust); font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.35; color: #fff; margin-bottom: 1rem; }
@@ -462,7 +465,7 @@
     .mb-facts { background: var(--cream-dark); border-bottom: 1px solid rgba(42,157,143,0.08); }
     .mb-facts__inner {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       text-align: center;
     }
     .mb-fact { padding: 2.1rem 1rem; }
@@ -1008,7 +1011,6 @@
   <section class="mb-facts" aria-label="Membership at a glance">
     <div class="container">
       <div class="mb-facts__inner">
-        <div class="mb-fact"><strong>$30.00 / month</strong><span>with 5 day free trial</span></div>
         <div class="mb-fact"><strong>85</strong><span>lessons</span></div>
         <div class="mb-fact"><strong>4.5 hours</strong><span>of video content</span></div>
       </div>
