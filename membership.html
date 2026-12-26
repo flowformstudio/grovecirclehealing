@@ -378,8 +378,8 @@
     .mb-hero__lede {
       color: rgba(255,255,255,0.72);
       font-size: 1.08rem;
-      max-width: 540px;
-      margin-bottom: 2.2rem;
+      max-width: 560px;
+      margin-bottom: 1.4rem;
     }
     .mb-price {
       display: flex;
@@ -405,6 +405,11 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
     }
+    .mb-hero__tagline { font-family: var(--font-display); font-size-adjust: var(--font-display-adjust); font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.35; color: #fff; margin-bottom: 1rem; }
+    .mb-hero__gets { list-style: none; margin: 0 0 2rem; padding: 0; max-width: 560px; display: grid; gap: 0.7rem; }
+    .mb-hero__gets li { position: relative; padding-left: 1.7rem; color: rgba(255,255,255,0.72); line-height: 1.6; }
+    .mb-hero__gets li::before { content: ''; position: absolute; left: 0.2rem; top: 0.4em; width: 0.35rem; height: 0.7rem; border: solid var(--gold-light); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .mb-hero__gets strong { color: #fff; font-weight: 600; }
     .mb-hero__actions { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
     .mb-price-year { margin: -1.2rem 0 2rem; font-size: 0.92rem; color: rgba(255,255,255,0.72); }
     .mb-price-year a { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.4); }
@@ -967,7 +972,14 @@
         <div>
           <p class="eyebrow animate">Membership</p>
           <h1 class="animate animate-delay-1">Grove Circle <em>Membership</em></h1>
-          <p class="mb-hero__lede animate animate-delay-2">Join our Grove Circle Membership to deepen your intuition, unlock your inner power, and connect with a supportive community through monthly guided meditations, coaching exercises, and exclusive perks.</p>
+          <p class="mb-hero__tagline animate animate-delay-1">A safe place to grow, learn &amp; heal.</p>
+          <p class="mb-hero__lede animate animate-delay-2">An online spiritual community where you learn practical tools to trust your intuition, care for your emotional well-being, and feel more connected to yourself and others.</p>
+          <ul class="mb-hero__gets animate animate-delay-2">
+            <li><strong>A live 90-minute class each month</strong> with teaching, discussion, guided meditation and sound healing</li>
+            <li><strong>A live Prayer Circle each month</strong> for yourself or someone in need</li>
+            <li><strong>A library of past classes,</strong> meditations and sound healing videos</li>
+            <li><strong>A private Facebook group</strong> to connect with other members</li>
+          </ul>
           <div class="mb-price animate animate-delay-3">
             <span class="mb-price__amount">$30.00</span>
             <span class="mb-price__per">/ month</span>
