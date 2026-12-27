@@ -285,26 +285,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is the Grove Circle Membership?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Grove Circle Membership is an online community led by Chris Young-Ginzburg, offering monthly interactive classes that support personal growth, intuitive development, and energetic well-being. Each class explores a unique theme through practical teachings, psychic and energy-healing exercises, guided meditation, sound healing, and meaningful group discussion. Members also enjoy monthly Prayer Circles and a growing library of resources to deepen their self-awareness, strengthen their intuition, and feel supported on their journey."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "How much does the membership cost?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The Grove Circle Membership is $30.00 / month with a 3 day free trial. A one-year membership is $288 (20% off)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What do members get?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Members get 85 lessons and 2+ years of recordings: monthly class videos, a monthly prayer circle, sound healing videos, Sacred Space classes and meditations, a private Facebook group, and book recommendations."
             }
           },
           {
@@ -628,47 +612,6 @@
     }
 
     /* ── WHAT AWAITS ──────────────────────────────────────────── */
-    .mb-awaits { padding: 7rem 0; background: var(--cream-dark); }
-    .mb-awaits__inner {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-      gap: 5rem;
-      align-items: start;
-    }
-    .mb-awaits__head { position: sticky; top: 7rem; }
-    .mb-awaits__head h2 { margin-bottom: 1.5rem; }
-    .mb-awaits__head p { color: var(--muted); font-size: 1.05rem; }
-    .mb-checks { list-style: none; display: flex; flex-direction: column; gap: 1.1rem; }
-    .mb-checks li {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 1.3rem;
-      align-items: start;
-      padding: 1.9rem 2rem;
-      background: var(--cream);
-      border-radius: var(--radius-md);
-      box-shadow: 0 2px 12px rgba(26, 25, 22, 0.05);
-    }
-    .mb-checks__tick {
-      display: flex; align-items: center; justify-content: center;
-      width: 40px; height: 40px;
-      border-radius: 50%;
-      background: var(--teal);
-      flex-shrink: 0;
-    }
-    .mb-checks__tick::before {
-      content: '';
-      width: 13px; height: 7px;
-      border-left: 2px solid #fff;
-      border-bottom: 2px solid #fff;
-      transform: rotate(-45deg) translate(1px, -2px);
-    }
-    .mb-checks p {
-      font-family: var(--font-display); font-size-adjust: var(--font-display-adjust);
-      font-size: 1.45rem;
-      line-height: 1.35;
-      color: var(--charcoal);
-    }
 
     /* ── CURRICULUM ───────────────────────────────────────────── */
     .mb-curr { padding: 7rem 0; }
@@ -785,17 +728,9 @@
     .mb-about img { width: 120px; height: 120px; margin-bottom: 1.2rem; }
     .mb-offer__badge { display: inline-block; margin: 0 0 1rem; padding: .35rem .9rem; border-radius: 999px; background: rgba(212,175,55,.16); border: 1px solid rgba(232,205,130,.45); color: var(--gold-light); font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
     .mb-about h3 { font-size: 1.55rem; margin-bottom: .6rem; }
-    .mb-offer__price { display: flex; align-items: baseline; justify-content: center; gap: .4rem; margin: 0 0 .3rem; }
+    .mb-offer__price { display: flex; align-items: baseline; justify-content: center; gap: .4rem; margin: 0 0 1.6rem; }
     .mb-offer__amount { font-family: var(--font-display); font-size-adjust: var(--font-display-adjust); font-size: 3.6rem; font-weight: 600; line-height: 1; color: #fff; letter-spacing: -.02em; }
     .mb-offer__per { font-size: 1rem; color: rgba(255,255,255,.7); }
-    .mb-offer__trial { color: var(--gold-light); font-size: .92rem; margin-bottom: 1.6rem; }
-    .mb-offer__stats { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-bottom: 1.5rem; }
-    .mb-offer__stats div { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: .85rem .5rem; }
-    .mb-offer__stats strong { display: block; font-family: var(--font-display); font-size-adjust: var(--font-display-adjust); font-size: 1.5rem; font-weight: 600; color: #fff; line-height: 1.1; }
-    .mb-offer__stats span { font-size: .78rem; color: rgba(255,255,255,.65); }
-    .mb-about ul.mb-offer__list { border-top: none; margin: 0 0 1.8rem; text-align: left; }
-    .mb-about .mb-offer__list li { border-bottom: none; padding: .45rem 0 .45rem 1.9rem; position: relative; color: rgba(255,255,255,.85); font-size: .92rem; }
-    .mb-offer__list li::before { content: ''; position: absolute; left: 0; top: .55rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: rgba(212,175,55,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='%23E8CD82' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat; }
     .mb-offer__cta { gap: .5rem; }
     .mb-offer__cta span { transition: transform .3s ease; }
     .mb-offer__cta:hover span { transform: translateX(4px); }
@@ -820,7 +755,7 @@
     .mb-bonus__head .eyebrow { margin-bottom: 1rem; }
     .mb-bonus__head h2 { color: #fff; margin-bottom: 1rem; }
     .mb-bonus__head p { color: rgba(255,255,255,0.6); font-size: 1.05rem; }
-    .mb-bonus__grid { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .mb-bonus__grid { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
     .mb-bonus__card {
       padding: 2.4rem 2.1rem;
       border: 1px solid rgba(255,255,255,0.1);
@@ -880,8 +815,6 @@
       .mb-next__card { grid-template-columns: 1fr; }
       .mb-next__art img { aspect-ratio: 1; }
       .mb-next__body { padding: 2.5rem 2rem; }
-      .mb-awaits__inner { grid-template-columns: 1fr; gap: 2.5rem; }
-      .mb-awaits__head { position: static; }
       .mb-bonus__grid { grid-template-columns: 1fr; }
       .mb-video__frame { aspect-ratio: 4 / 3; }
       .mb-video__frame::after { background: linear-gradient(0deg, rgba(12,26,23,0.9) 0%, rgba(12,26,23,0.25) 60%, rgba(12,26,23,0) 100%); }
@@ -890,7 +823,7 @@
     }
     @media (max-width: 600px) {
       .container { padding: 0 1.4rem; }
-      .mb-next, .mb-awaits, .mb-curr, .mb-bonus { padding: 4.5rem 0; }
+      .mb-next, .mb-curr, .mb-bonus { padding: 4.5rem 0; }
       .mb-video { padding-bottom: 4.5rem; }
       .mb-fact { padding: 1.5rem 0.4rem; }
       .mb-fact strong { font-size: 1.5rem; }
@@ -899,8 +832,6 @@
       .mb-chapter__count { display: none; }
       .mb-lessons { padding: 0 1.2rem 0.8rem; }
       .mb-lessons li { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-      .mb-checks li { padding: 1.4rem 1.3rem; gap: 1rem; }
-      .mb-checks p { font-size: 1.25rem; }
       .mb-hero__actions .btn { width: 100%; justify-content: center; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -1055,24 +986,6 @@
           <span class="mb-video__title">A video introduction to prospective members.</span>
         </span>
       </button>
-    </div>
-  </section>
-
-
-  <!-- ═══ WHAT AWAITS YOU ═══════════════════════════════════════ -->
-  <section class="mb-awaits" id="what-awaits">
-    <div class="container">
-      <div class="mb-awaits__inner">
-        <div class="mb-awaits__head">
-          <h2 class="animate">What Awaits You in the Membership</h2>
-          <p class="animate animate-delay-1">As a member, you’ll embark on a journey to nurture your intuitive abilities, foster deep connections, and unlock your true potential.</p>
-        </div>
-        <ul class="mb-checks">
-          <li class="animate"><span class="mb-checks__tick" aria-hidden="true"></span><p>Embrace and grow your intuitive powers!</p></li>
-          <li class="animate animate-delay-1"><span class="mb-checks__tick" aria-hidden="true"></span><p>Connect and grow with a like-hearted community in a safe environment to explore, play and transform.</p></li>
-          <li class="animate animate-delay-2"><span class="mb-checks__tick" aria-hidden="true"></span><p>Gain regular, monthly guidance to discover your voice's potential, enhance your personal healing abilities, and explore further aspects of self-discovery.</p></li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -1266,17 +1179,6 @@
           <p class="mb-offer__badge">3 days free</p>
           <h3>Join the Grove Circle</h3>
           <p class="mb-offer__price"><span class="mb-offer__amount">$30</span><span class="mb-offer__per">/ month</span></p>
-          <p class="mb-offer__trial">Start with a 3-day free trial</p>
-          <div class="mb-offer__stats">
-            <div><strong>85</strong><span>lessons</span></div>
-            <div><strong>2+ years</strong><span>of recordings</span></div>
-          </div>
-          <ul class="mb-offer__list">
-            <li>Live classes &amp; prayer circles</li>
-            <li>Sound healing videos &amp; meditations</li>
-            <li>Private Facebook community</li>
-            <li>Bonus intuition class &amp; guest teachers</li>
-          </ul>
           <a href="https://grovecirclehealing.thinkific.com/cart/add_product/3003373?price_id=3861534" class="btn btn-white mb-offer__cta">Start Your Free Trial <span aria-hidden="true">&rarr;</span></a>
           <p class="mb-offer__fine">Then $30/month after your trial</p>
           <a class="mb-offer__yearly" href="https://grovecirclehealing.thinkific.com/enroll/3003373?price_id=3893579">Or pay yearly, <strong>$288</strong> <span class="mb-offer__save">Save 20%</span></a>
@@ -1297,17 +1199,12 @@
         <article class="mb-bonus__card animate">
           <p class="mb-bonus__num" aria-hidden="true">01</p>
           <h3>Sound Healing Videos</h3>
-          <p>You'll receive exclusive videos of my Sound Healing sessions from special events, allowing you to experience the healing benefits as if you were there in person. As an added perk, you'll also gain early access to new content, personalized insights, and behind-the-scenes looks at my healing practices, making this a truly unique and enriching experience.</p>
+          <p>Watch my sound healing sessions from special events, and feel the benefits as if you were there in person.</p>
         </article>
         <article class="mb-bonus__card animate animate-delay-1">
           <p class="mb-bonus__num" aria-hidden="true">02</p>
           <h3>Past Classes From Other Events</h3>
-          <p>You'll gain exclusive access to recordings of my past classes, which include powerful guided meditations, energy healing sessions, and psychic training. These videos allow you to benefit from the teachings and practices as if you were attending in person. Additionally, you'll receive early access to new content, personalized insights, and behind-the-scenes looks at my healing practices, making this membership a truly unique and enriching experience.</p>
-        </article>
-        <article class="mb-bonus__card animate animate-delay-2">
-          <p class="mb-bonus__num" aria-hidden="true">03</p>
-          <h3>Prayer Circle</h3>
-          <p>Members will have a monthly opportunity to participate in a prayer session, either for themselves or someone in need with me as your guide. I'll provide sound healing, channeled songs, Light Language, and a guided journey for all to share, fostering a healing atmosphere for those requiring support.</p>
+          <p>Recordings of my classes from other events, with guided meditations, energy healing and psychic training.</p>
         </article>
       </div>
     </div>
@@ -1336,16 +1233,8 @@
       </div>
       <div class="faq-list">
         <div class="faq-item animate">
-          <h3>What is the Grove Circle Membership?</h3>
-          <p>The Grove Circle Membership is an online community led by Chris Young-Ginzburg, offering monthly interactive classes that support personal growth, intuitive development, and energetic well-being. Each class explores a unique theme through practical teachings, psychic and energy-healing exercises, guided meditation, sound healing, and meaningful group discussion. Members also enjoy monthly Prayer Circles and a growing library of resources to deepen their self-awareness, strengthen their intuition, and feel supported on their journey.</p>
-        </div>
-        <div class="faq-item animate">
           <h3>How much does the membership cost?</h3>
           <p>The Grove Circle Membership is $30.00 / month with a 3 day free trial. A one-year membership is $288 (20% off).</p>
-        </div>
-        <div class="faq-item animate">
-          <h3>What do members get?</h3>
-          <p>Members get 85 lessons and 2+ years of recordings: monthly class videos, a monthly prayer circle, sound healing videos, Sacred Space classes and meditations, a private Facebook group, and book recommendations.</p>
         </div>
         <div class="faq-item animate">
           <h3>When is the next class?</h3>
